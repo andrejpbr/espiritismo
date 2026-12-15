@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" font-family="system-ui, 'Segoe UI', Roboto, Arial, sans-serif" text-anchor="middle">
+  <rect width="800" height="420" fill="#faf8f4"/>
+  <circle cx="290" cy="210" r="170" fill="#237c6d" fill-opacity=".16" stroke="#237c6d" stroke-width="3"/>
+  <circle cx="510" cy="210" r="170" fill="#5b4cb8" fill-opacity=".16" stroke="#5b4cb8" stroke-width="3"/>
+  <g fill="#1f1d1a">
+    <text x="228" y="190" font-size="25" font-weight="700">Elemento<tspan x="228" dy="30">material</tspan></text>
+    <text x="228" y="262" font-size="18">objeto da Ciência</text>
+    <text x="572" y="190" font-size="25" font-weight="700">Elemento<tspan x="572" dy="30">espiritual</tspan></text>
+    <text x="572" y="262" font-size="18">objeto do<tspan x="572" dy="24">Espiritismo</tspan></text>
+    <text x="400" y="204" font-size="16" font-weight="600">Forças vivas<tspan x="400" dy="22">da natureza</tspan></text>
+  </g>
+</svg>

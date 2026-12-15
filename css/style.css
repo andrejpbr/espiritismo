@@ -314,6 +314,14 @@ table.tabela { width: 100%; min-width: 32rem; border-collapse: collapse; font-fa
 .tabela tbody tr:nth-child(even) { background: var(--bg-2); }
 .tabela tbody tr:hover { background: var(--accent-soft); }
 
+/* Imagem no texto, com legenda (as cores acompanham o tema) */
+figure.figura { width: fit-content; max-width: 100%; margin: 2rem auto; padding: .75rem; background: var(--bg-2); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: 0 2px 12px rgba(var(--shadow-rgb), calc(.08 * var(--shadow-k))); }
+.figura img { height: auto; margin-inline: auto; border-radius: 8px; }
+.figura figcaption { width: 0; min-width: 100%; padding: .75rem .25rem 0; font-family: var(--sans); font-size: .77em; line-height: 1.5; text-align: center; color: var(--text-mute); }
+.figura figcaption b { color: var(--text-dim); font-weight: 600; }
+/* suaviza o brilho das imagens claras nos temas de fundo escuro */
+:root[data-theme="escuro"] .figura img, :root[data-theme="azul"] .figura img { filter: brightness(.88); }
+
 /* Referências */
 .referencias { margin-top: 2.5rem; }
 .referencias h2 { font-size: .86rem; letter-spacing: .22em; text-transform: uppercase; color: var(--text-mute); margin: 0 0 1rem; }
@@ -372,6 +380,8 @@ table.tabela { width: 100%; min-width: 32rem; border-collapse: collapse; font-fa
   .site-header, .paginacao, .topo, .site-footer, .trilha { display: none; }
   .roteiro { border: 0; background: none; padding: 0; }
   blockquote.citacao { background: none; }
+  figure.figura { background: none; box-shadow: none; break-inside: avoid; }
+  :root[data-theme] .figura img { filter: none; }
   .tabela-wrap { overflow: visible; }
   table.tabela { min-width: 0; }
   .tabela thead th, .tabela tbody tr:nth-child(even) { background: none; }
