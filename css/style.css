@@ -302,6 +302,18 @@ sup.ref a:hover { background: var(--accent); color: var(--on-accent); }
 
 .destaque { background: var(--accent-soft); border: 1px solid var(--accent-border); border-radius: 10px; padding: 1rem 1.2rem; font-family: var(--sans); font-size: .95rem; color: var(--text-dim); }
 
+/* Tabela (com legenda; rola na horizontal em telas estreitas) */
+.tabela-wrap { overflow-x: auto; margin: 1.75rem 0; }
+.tabela-wrap:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+table.tabela { width: 100%; min-width: 32rem; border-collapse: collapse; font-family: var(--sans); font-size: .85em; line-height: 1.5; }
+.tabela caption { caption-side: bottom; padding-top: .75rem; text-align: left; font-size: .9em; color: var(--text-mute); }
+.tabela caption b { color: var(--text-dim); font-weight: 600; }
+.tabela th, .tabela td { padding: .7rem .9rem; border: 1px solid var(--line); text-align: left; vertical-align: top; }
+.tabela thead th { background: var(--surface-2); color: var(--accent); border-bottom: 2px solid var(--accent); font-weight: 700; }
+.tabela tbody th { font-weight: 600; }
+.tabela tbody tr:nth-child(even) { background: var(--bg-2); }
+.tabela tbody tr:hover { background: var(--accent-soft); }
+
 /* Referências */
 .referencias { margin-top: 2.5rem; }
 .referencias h2 { font-size: .86rem; letter-spacing: .22em; text-transform: uppercase; color: var(--text-mute); margin: 0 0 1rem; }
@@ -360,6 +372,10 @@ sup.ref a:hover { background: var(--accent); color: var(--on-accent); }
   .site-header, .paginacao, .topo, .site-footer, .trilha { display: none; }
   .roteiro { border: 0; background: none; padding: 0; }
   blockquote.citacao { background: none; }
+  .tabela-wrap { overflow: visible; }
+  table.tabela { min-width: 0; }
+  .tabela thead th, .tabela tbody tr:nth-child(even) { background: none; }
+  .tabela tr { break-inside: avoid; }
   q, blockquote.citacao p, .obra, .roteiro h1 { color: #000; }
 }
 
